@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+
+        <title>BLOG</title>
+        <link>https://dandermor.github.io/P12-Daniel-Anderson/</link>
+        <description>---</description>
+
+        <item>
+            <title>Entrada 1</title>
+            <link>---</link>
+            <guid isPermaLink="false">BLOG001</guid>
+            <pubDate>---</pubDate>
+            <description>---</description>
+            <enclosure url="" length="" type=""/>
+        </item>
+        
+    </channel>
+</rss>

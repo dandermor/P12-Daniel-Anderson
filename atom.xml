@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>---</id>
+    <title>BLOG</title>
+    <updated>---</updated>
+    <author>
+        <name></name>
+    </author>
+
+    <entry>
+        <id>BLOG001</id>
+        <title>Entrada 1</title>
+        <updated>---</updated>
+        <link href="---"/>
+        <published>---</published>
+        <summary>---</summary>
+        <content type="html">---</content>
+    </entry>
+</feed>
